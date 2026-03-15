@@ -1,0 +1,11 @@
+# Ignore all output images but keep the directory structure
+*.jpg
+*.jpeg
+*.png
+
+# Keep the summary document
+!TEST_RESULTS_SUMMARY.md
+
+# Keep README files
+!README.md
+!*/README.md

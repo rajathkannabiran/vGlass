@@ -1,0 +1,62 @@
+{
+  "aviator_1": {
+    "path": "data/glasses/aviator_1.png",
+    "name": "Classic Aviator",
+    "shape": "aviator",
+    "style": "sunglasses",
+    "color": "gold",
+    "width": 140,
+    "bridge_width": 14,
+    "recommended_face_shapes": ["oval", "square", "heart"],
+    "calibration": {
+      "scale_multiplier": 2.4,
+      "vertical_offset": 0.42,
+      "horizontal_offset": 0
+    }
+  },
+  "rectangle_1": {
+    "path": "data/glasses/rectangle_1.png",
+    "name": "Modern Rectangle",
+    "shape": "rectangle",
+    "style": "reading",
+    "color": "black",
+    "width": 135,
+    "bridge_width": 16,
+    "recommended_face_shapes": ["round", "oval"],
+    "calibration": {
+      "scale_multiplier": 2.0,
+      "vertical_offset": 0.45,
+      "horizontal_offset": 0
+    }
+  },
+  "round_1": {
+    "path": "data/glasses/round_1.png",
+    "name": "Vintage Round",
+    "shape": "round",
+    "style": "reading",
+    "color": "brown",
+    "width": 130,
+    "bridge_width": 18,
+    "recommended_face_shapes": ["square", "oblong"],
+    "calibration": {
+      "scale_multiplier": 2.2,
+      "vertical_offset": 0.45,
+      "horizontal_offset": 0
+    }
+  },
+  "cat_eye_1": {
+    "path": "data/glasses/cat_eye_1.png",
+    "name": "Retro Cat Eye",
+    "shape": "cat_eye",
+    "style": "reading",
+    "color": "black",
+    "width": 138,
+    "bridge_width": 15,
+    "recommended_face_shapes": ["square", "heart", "oblong"],
+    "calibration": {
+      "scale_multiplier": 2.3,
+      "vertical_offset": 0.43,
+      "horizontal_offset": 0
+    }
+  }
+}
